@@ -1,0 +1,41 @@
+{
+  "_id": {
+    "$oid": "676810a1f1a2b3c4d5e60101"
+  },
+  "author": {
+    "_id": {
+      "$oid": "676810a1f1a2b3c4d5e60001"
+    },
+    "username": "aruzhan_k",
+    "displayName": "Aruzhan Kassymova",
+    "avatarUrl": "https://cdn.pulsenet.kz/avatars/aruzhan_k.jpg"
+  },
+  "text": "Finished modeling our MongoDB schema for PulseNet! Embedding the last 5 comments makes post pages fly.",
+  "mediaUrls": [
+    "https://cdn.pulsenet.kz/posts/schema_crd.png"
+  ],
+  "tags": [
+    "mongodb",
+    "nosql",
+    "aitu"
+  ],
+  "stats": {
+    "likesCount": 37,
+    "commentsCount": 8
+  },
+  "recentComments": [
+    {
+      "commentId": {
+        "$oid": "676810a1f1a2b3c4d5e60208"
+      },
+      "authorUsername": "dias_n",
+      "text": "Clean CRD! Extended reference saved us a lookup too.",
+      "createdAt": {
+        "$date": "2026-12-21T16:40:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-12-21T15:10:00Z"
+  }
+}

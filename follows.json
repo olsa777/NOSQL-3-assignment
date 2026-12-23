@@ -1,0 +1,14 @@
+{
+  "_id": {
+    "$oid": "676810a1f1a2b3c4d5e60401"
+  },
+  "followerId": {
+    "$oid": "676810a1f1a2b3c4d5e60002"
+  },
+  "followeeId": {
+    "$oid": "676810a1f1a2b3c4d5e60001"
+  },
+  "createdAt": {
+    "$date": "2026-10-05T12:00:00Z"
+  }
+}

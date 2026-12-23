@@ -1,0 +1,18 @@
+{
+  "_id": {
+    "$oid": "676810a1f1a2b3c4d5e60001"
+  },
+  "username": "aruzhan_k",
+  "displayName": "Aruzhan Kassymova",
+  "email": "aruzhan.k@astanait.edu.kz",
+  "bio": "BDA-2503 student at AITU. Data engineering, coffee, and astrophotography.",
+  "avatarUrl": "https://cdn.pulsenet.kz/avatars/aruzhan_k.jpg",
+  "stats": {
+    "postsCount": 42,
+    "followersCount": 185,
+    "followingCount": 64
+  },
+  "createdAt": {
+    "$date": "2026-09-01T08:30:00Z"
+  }
+}

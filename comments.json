@@ -1,0 +1,18 @@
+{
+  "_id": {
+    "$oid": "676810a1f1a2b3c4d5e60208"
+  },
+  "postId": {
+    "$oid": "676810a1f1a2b3c4d5e60101"
+  },
+  "author": {
+    "_id": {
+      "$oid": "676810a1f1a2b3c4d5e60002"
+    },
+    "username": "dias_n"
+  },
+  "text": "Clean CRD! Extended reference saved us a lookup too.",
+  "createdAt": {
+    "$date": "2026-12-21T16:40:00Z"
+  }
+}
